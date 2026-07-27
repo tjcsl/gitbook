@@ -8,7 +8,7 @@ Ceph is developed by Red Hat, Inc. and is used by organizations like CERN, Cisco
 
 ## Servers
 
-Currently, we have 3 OSD servers and 3 monitor/manager/metadata servers in the Ceph cluster. Each OSD server \([karel](../../../machines/ceph/karel.md), [wumpus](../../../machines/ceph/wumpus.md), and [stobar](../../../machines/ceph/stobar.md) \) has 12×4TB HDD and 2×400GB SSDs.
+Currently, we have 3 monitor/manager/metadata servers and a total of 33 OSDs — 30 OSDs with 10TB disks and 3 OSDs with 4TB disks. (combined capacity of 312TB!) Here are our servers: [karel](../../../machines/ceph/karel.md), [wumpus](../../../machines/ceph/wumpus.md), and [stobar](../../../machines/ceph/stobar.md)
 
 ## Architecture
 
