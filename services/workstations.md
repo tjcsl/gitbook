@@ -17,7 +17,7 @@ Most workstations have **similar** specifications listed below:
 | RAM           | 1-2x Hynix 8GB DDR4-2133                |
 | GPU           | NVIDIA Quadro K620                      |
 | Hard Disks    | 1 Terabyte HDD                          |
-| OS            | Debian 12                               |
+| OS            | Debian 13                               |
 
 ## The Pit Workstations
 
@@ -34,68 +34,72 @@ Most workstations have **similar** specifications listed below:
 
 Almost half of our workstations are located in Rm 200. These workstations are used mainly for AI and senior research.
 
-* **`torvalds`**
-* **`thompson`**
-* **`stallman`**
-* **`boyce`**
-* **`hopper`**
-* **`yilma`**
-* **`wienckowski`**
-* **`tsui`**
-* **`beethoven`**
-* **`emery`**
-* **`walsh`**
-* **`berkheimer`**
-* **`winstead`**
-* **`allen`**
-* **`lepple`**
-* **`street`**
-* **`kurtz`**
-* **`watson`**
-* **`wozniah`**
-* **`eich`**
-* **`liskov`**
-* **`hartmanis`**
-* **`babbage`**
-* **`berners-lee`**
-* **`wall`**
-* **`captainfalcon`**
-* **`amdahl`**
+* `eevee`
+* `meowth`
+* `psyduck`
+* `growlithe`
+* `machop`
+* `geodude`
+* `slowpoke`
+* `bulbasaur`
+* `ivysaur`
+* `venusaur`
+* `charmander`
+* `charmeleon`
+* `charizard`
+* `squirtle`
+* `wartortle`
+* `blastoise`
+* `caterpie`
+* `metapod`
+* `butterfree`
+* `pikachu`
+* `gastly`
+* `beedrill`
+* `pidgey`
+* `snorlax`
+* `onix`
+* `cubone`
+* `lapras`
 
 ## Room 202 <a href="#id-202" id="id-202"></a>
 
 The other half of our workstations are located in Room 202. These workstations can be accessed remotely through Guacamole, or used over ssh / in-person.
 
-* **`puccini`**
-* **`rachmaninoff`**
-* **`wagner`**
-* **`vivaldi`**
-* **`schumann`**
-* **`handel`**
-* **`faure`**
-* **`debussy`**
-* **`copland`**
-* **`chopin`**
-* **`brahms`**
-* **`bernstein`**
-* **`satie`**
-* **`ravel`**
-* **`scarlatti`**
-* **`schubert`**
-* **`berlioz`**
-* **`bach`**
-* **`haydn`**
-* **`tchaikovsky`**
-* **`mendelssohn`**
-* **`pachelbel`**
-* **`mahler`**
-* **`vecchio`**
-* **`holst`**
-* **`liszt`**
+* `prokofiev`
+* `hindemith`
+* `puccini`
+* `rachmaninoff`
+* `wagner`
+* `vivaldi`
+* `stravinsky`
+* `schumann`
+* `handel`
+* `gershwin`
+* `faure`
+* `debussy`
+* `copland`
+* `chopin`
+* `brahms`
+* `bernstein`
+* `satie`
+* `ravel`
+* `scarlatti`
+* `schubert`
+* `berlioz`
+* `bach`
+* `haydn`
+* `tchaikovsky`
+* `mendelssohn`
+* `pachelbel`
+* `mahler`
+* `vecchio`
+* `holst`
+* `liszt`
 
 ## Accessing the Workstations
 
-Accessing is fairly simple when it comes to workstations. If your on VPN, just running `ssh <WORKSTATION_NAME>.csl.tjhsst.edu` (running `ssh <WORKSTATION_NAME>` should also work as well) should do the trick, however if your not on VPN, there are a few steps:
+Accessing is fairly simple when it comes to workstations. If you're on VPN, just running `ssh <WORKSTATION_NAME>.csl.tjhsst.edu` (running `ssh <WORKSTATION_NAME>` should also work as well) should do the trick, however if your not on VPN, there are a few steps:
 
 {% hint style="info" %}
 Note that you should always check if the workstation is SSHable in the first place, by simply checking if it is pingable by running `ping <WORKSTATION_NAME>`. If it is not pingable, then it is likely off or broken. Ask the Workstations Lead(s) if you have questions.
@@ -105,3 +109,5 @@ Note that you should always check if the workstation is SSHable in the first pla
 2. Once your in, you should just SSH into the workstation as so: `ssh <WORKSTATION_NAME>`.
 
 For more specific information on CSL workstations are located in [our runbooks](../general/documentation/runbooks.md).
+
+Note that some workstations are being used for other purposes and may not be accessible.
