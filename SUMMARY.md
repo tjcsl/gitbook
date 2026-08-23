@@ -143,6 +143,7 @@
   * [Other](machines/other/README.md)
     * [ASM](machines/other/asm.md)
     * [Duke](machines/other/duke.md)
+    * [Unicron](machines/other/duke-1.md)
     * [Snowy](machines/other/snowy.md)
     * [Sauron](machines/other/pitcairn.md)
     * [Sun Servers](machines/other/sun-servers/README.md)

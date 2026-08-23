@@ -8,7 +8,7 @@ First, download and install Git from [here](https://git-scm.com/downloads) if yo
 
 Install Docker by following [these instructions](https://www.docker.com/products/docker-desktop/) based on your operating system. For Windows and Mac users, install Docker Desktop.
 
-After installing Git and Docker, fork the [`tjcsl/ion`](https://github.com/tjcsl/ion) repository, and clone your forked Ion repository_._ Once the cloning completed, `cd` into the `intranet` directory.
+After installing Git and Docker, fork the [`tjcsl/ion`](https://github.com/tjcsl/ion) repository, and clone your forked Ion repositor&#x79;_._ Once the cloning completed, `cd` into the `intranet` directory.
 
 ```
 $ git clone git@github.com:<YOUR_GITHUB_USERNAME>/ion.git intranet

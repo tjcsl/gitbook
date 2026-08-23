@@ -42,7 +42,7 @@ Who built it?
 
 The original, Sysadmin Class of 1996 fridge team is (In alphabetical order):
 
-* [Nick Allen](http://web.archive.org/web/20021219173924/http://www.tjhsst.edu/\~nallen/)
+* [Nick Allen](http://web.archive.org/web/20021219173924/http://www.tjhsst.edu/~nallen/)
 * [Pat Coleman](http://web.archive.org/web/20021219173924/http://www.tjhsst.edu/people/pcoleman/)
 * [James Croall](http://web.archive.org/web/20021219173924/http://www.tjhsst.edu/people/jcroall/)
 * [Grant Emery](http://web.archive.org/web/20021219173924/http://www.tjhsst.edu/people/gemery/)
@@ -56,20 +56,20 @@ Current Status of Fridge's Development :
 
 For detailed info on the design process, check out the Logs. If you have any interest in the inner workings of the fridge's electronics, mail Charles, since he's the only one knowledgeable about the electronics part. We can't divulge all our secrets, but if you want to set up something similar, we can give you some guidance as to how the interfacing works under Linux.
 
-![\[X\]](http://web.archive.org/web/20021219173924im\_/http://www.tjhsst.edu/Fridge/check.gif)Gut a Cyber 910 Graphics Workstation (Hopefully a non-working one)
+![\[X\]](http://web.archive.org/web/20021219173924im_/http://www.tjhsst.edu/Fridge/check.gif)Gut a Cyber 910 Graphics Workstation (Hopefully a non-working one)
 
-![\[X\]](http://web.archive.org/web/20021219173924im\_/http://www.tjhsst.edu/Fridge/check.gif)Buy the Fridge
+![\[X\]](http://web.archive.org/web/20021219173924im_/http://www.tjhsst.edu/Fridge/check.gif)Buy the Fridge
 
-![\[X\]](http://web.archive.org/web/20021219173924im\_/http://www.tjhsst.edu/Fridge/check.gif)Clean the Fridge Up
+![\[X\]](http://web.archive.org/web/20021219173924im_/http://www.tjhsst.edu/Fridge/check.gif)Clean the Fridge Up
 
-![\[ \]](http://web.archive.org/web/20021219173924im\_/http://www.tjhsst.edu/Fridge/uncheck.gif)Integrate the Fridge into the Cyber's Casing
+![\[ \]](http://web.archive.org/web/20021219173924im_/http://www.tjhsst.edu/Fridge/uncheck.gif)Integrate the Fridge into the Cyber's Casing
 
-![\[X\]](http://web.archive.org/web/20021219173924im\_/http://www.tjhsst.edu/Fridge/check.gif)Set up `fridge.tjhsst.edu`
+![\[X\]](http://web.archive.org/web/20021219173924im_/http://www.tjhsst.edu/Fridge/check.gif)Set up `fridge.tjhsst.edu`
 
-![\[X\]](http://web.archive.org/web/20021219173924im\_/http://www.tjhsst.edu/Fridge/check.gif)Build the Parallel-Port Interface linking `fridge.tjhsst.edu`<->`fridge`
+![\[X\]](http://web.archive.org/web/20021219173924im_/http://www.tjhsst.edu/Fridge/check.gif)Build the Parallel-Port Interface linking `fridge.tjhsst.edu`<->`fridge`
 
-![\[X\]](http://web.archive.org/web/20021219173924im\_/http://www.tjhsst.edu/Fridge/check.gif)Write fridge-monitoring daemons
+![\[X\]](http://web.archive.org/web/20021219173924im_/http://www.tjhsst.edu/Fridge/check.gif)Write fridge-monitoring daemons
 
-![\[ \]](http://web.archive.org/web/20021219173924im\_/http://www.tjhsst.edu/Fridge/uncheck.gif)Remove all backup opening systems
+![\[ \]](http://web.archive.org/web/20021219173924im_/http://www.tjhsst.edu/Fridge/uncheck.gif)Remove all backup opening systems
 
-![\[X\]](http://web.archive.org/web/20021219173924im\_/http://www.tjhsst.edu/Fridge/check.gif)Sit back, relax, and get on yahoo\
+![\[X\]](http://web.archive.org/web/20021219173924im_/http://www.tjhsst.edu/Fridge/check.gif)Sit back, relax, and get on yahoo<br>

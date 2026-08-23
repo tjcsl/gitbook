@@ -101,5 +101,5 @@ updateref ldap://openldap1.tjhsst.edu
 
 ## See also
 
-* [NSS LDAP Templates](broken-reference)
-* [NSS LDAP](broken-reference)
+* [NSS LDAP Templates](/broken/pages/-LQuzqxlSydHskfbCusB)
+* [NSS LDAP](/broken/pages/-LQuzqxkXE8UJ095RVEB)

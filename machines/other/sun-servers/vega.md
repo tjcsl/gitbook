@@ -1,6 +1,6 @@
 # Vega
 
-**Vega** is a Sun Server located in the Machine Room. It is is currently used as a logging/SIEM server but previously ran [KVM Virtual Machines](broken-reference).
+**Vega** is a Sun Server located in the Machine Room. It is is currently used as a logging/SIEM server but previously ran [KVM Virtual Machines](/broken/pages/-LQP-VqCNKZMtQMDP-91).
 
 ## Technical Specifications
 

@@ -39,8 +39,8 @@ PING <IP> ([ip]) 56(84) bytes of data.
 
 This is a good result.  Now add this IP to DNS.  Make an `A` record for IPV4, `AAAA` for IPV6, and `PTR` record for reverse DNS (one for v4, one for v6).
 
-{% content-ref url="broken-reference" %}
-[Broken link](broken-reference)
+{% content-ref url="/broken/pages/-LKyHNaWi_zXociOaRNp" %}
+[Broken link](/broken/pages/-LKyHNaWi_zXociOaRNp)
 {% endcontent-ref %}
 
 With this IP, we can now generate a MAC address.  Use the `create_mac.sh` script, passing the IP as the only argument. It takes the IP, removes all `.` to make it one number, then converts that to hex and adds `02:00:` to the beginning.
