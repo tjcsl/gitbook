@@ -8,7 +8,7 @@ First, download and install Git from [here](https://git-scm.com/downloads) if yo
 
 Install Docker by following [these instructions](https://www.docker.com/products/docker-desktop/) based on your operating system. For Windows and Mac users, install Docker Desktop.
 
-After installing Git and Docker, fork the [`tjcsl/ion`](https://github.com/tjcsl/ion) repository, and clone your forked Ion repositor&#x79;_._ Once the cloning completed, `cd` into the `intranet` directory.
+After installing Git and Docker, fork the [`tjcsl/ion`](https://github.com/tjcsl/ion) repository, and clone your forked Ion repositor&#x79;_._ Once the cloning completed, `cd` into the `intranet` directory. Note that a more up to date guide will be located at [https://tjcsl.github.io/ion/setup/setup.html](https://tjcsl.github.io/ion/setup/setup.html).
 
 ```
 $ git clone git@github.com:<YOUR_GITHUB_USERNAME>/ion.git intranet
@@ -19,7 +19,7 @@ $ cd intranet
 Note: if your host machine is running Windows, please run `git config core.autocrlf input` before cloning to prevent line ending issues.
 {% endhint %}
 
-Also make sure that Docker Compose is installed along with `docker`, this is important when it comes to building and bringing the development environment to life.
+Also make sure that Docker Compose is installed along with `docker`, this is important when it comes to building and bringing the development environment to life. Make sure that during this process you are in the config/docker directory.
 
 Run `docker compose build` to get all the dependences that Ion needs, like `redis`, `postgres`, `celery`, etc. This should take a minute or two.
 

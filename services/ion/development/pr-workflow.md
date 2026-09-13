@@ -2,13 +2,15 @@
 
 ## Prerequisites
 
-Knowledge of Git is good to have for Ion development given that we store code in Git and use GitHub.
+Knowledge of Git is good to have for Ion development given that we store code in Git and use GitHub. Note that the most up to date version of this guide will be at [https://tjcsl.github.io/ion/developing/contributing.html](https://tjcsl.github.io/ion/developing/contributing.html).
+
+
 
 ## Branching
 
 Production code is stored on the `master` branch in the [Ion repo on GitHub](https://github.com/tjcsl/ion). The `dev` branch stores code used for testing before deploying to production.
 
-Non-Ion maintainers should develop on their own forks of the main GitHub repository. You can read about it [here](https://help.github.com/articles/fork-a-repo/).
+Non-Ion maintainers should develop on their own forks of the main GitHub repository. You can read about it [here](https://help.github.com/articles/fork-a-repo/).&#x20;
 
 ## Preparation
 

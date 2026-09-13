@@ -2,7 +2,7 @@
 
 Steps to install Ion are described in our Ansible playbooks.
 
-Information on how to run Ion in production is located in [our runbooks](../../general/documentation/runbooks.md).
+Information on how to run Ion in production is located in [our runbooks](../../general/documentation/runbooks.md). (Note that this information is closed to people with explicit permission only.)
 
 ## Troubleshooting tips
 

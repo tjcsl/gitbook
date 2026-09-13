@@ -6,7 +6,7 @@ description: Director Development using Vagrant
 
 ## Getting Started
 
-Similar to Ion, Director has a setup using Vagrant. This page will go over about setting up for Director using Vagrant.
+Similar to Ion, Director has a setup using Vagrant. This page will go over about setting up for Director using Vagrant. Refer to the Github page for setting up a developer environment for more up to date information.
 
 First off, install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](https://www.vagrantup.com/downloads), VirtualBox is a virtualization program, and Vagrant is the development environment in where we'll run Director. For more information about those two services, please take a look at their documentation linked below.
 
