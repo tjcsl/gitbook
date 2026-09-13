@@ -30,16 +30,16 @@ All the software installation routines have been broken up into their own roles,
 
 #### Custom cluster software
 
-This is needed because the latest versions \(with necessary functionality\) aren't available in the CentOS repos.
+This is needed because the latest versions (with necessary functionality) may not be available in the repos.
 
-* slurm \(18.08.4\)
-* openmpi \(3.1.3\)
-* opencv \(3.4.5\)
-* abinit \(8.10.1\)
+* slurm
+* openmpi&#x20;
+* opencv
+* abinit
 
 #### Custom Software install process
 
-The best way to make a new play to install a new custom software is by copying one of the existing plays \(I like to copy openmpi\). The general process goes like this:
+The best way to make a new play to install a new custom software is by copying one of the existing plays (I like to copy openmpi). The general process goes like this:
 
 * Install dependencies
 * Download tarball
@@ -64,7 +64,7 @@ Make sure you run the regular ansible play before installing software; you don't
 
 ### Regular Ansible playbook run
 
-After becoming root on infosphere:
+After becoming root on infoprism:
 
 ```bash
 cd ~/ansible
@@ -75,16 +75,15 @@ ansible-playbook -i hosts --ask-vault-pass clustermaster.yml --skip-tags=install
 
 ## Current concerns
 
-These are problems with the cluster present at the time of documentation \(March 2019\). If you can fix them, good job!
+These are problems with the cluster present at the time of documentation (March 2019). If you can fix them, good job!
 
 * The cluster plays fail on new machines, needing to be run multiple times before going all the way through. Try to be better.
-* Sometimes the mounts come offline, and an extra ansible command needs to be run on reboot \(`ansible {hostgroup} [-k] -m command -a "mount -a"`\).
-* Some borg nodes can't netboot. Minimal issue, as a regular [CentOS](../../technologies/operating-systems/centos.md) install stick works fine.
+* Sometimes the mounts come offline, and an extra ansible command needs to be run on reboot (`ansible {hostgroup} [-k] -m command -a "mount -a"`).
+* Some borg nodes can't netboot. Minimal issue, as a regular install stick works fine.
 * Some borg nodes now aren't getting DHCP either.
 * Graphics card compatability on Borg nodes is super spotty. Moving around cards until they work in a node.
 * Dylan said to look at DHCP forwarding on [Imply](../../machines/switches/imply.md) to attempt to fix HPC issue.
 * `zoidberg` is currently being routed through the [Workstation](../workstations.md) VLAN in order to get networking due to the below problem.
 * The HPC rack can't get DHCP addresses, ~~and most attempts at static IPs fail as well.~~ but it looks like setting a static ip through `/etc/sysconfig/network/ifcfg-bond0` works. The nodes currently up are fine as long as they don't get rebooted.
-* `hpc7` and `hpc11` are super offline \(have been for a while now\), `hpc9`is offline due to the above issue \(was rebooted\).
+* `hpc7` and `hpc11` are super offline (have been for a while now), `hpc9`is offline due to the above issue (was rebooted).
 * X11 forwarding doesn't work, problem with slurm. See [this bug report](https://bugs.schedmd.com/show_bug.cgi?id=5692).
-

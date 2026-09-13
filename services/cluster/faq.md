@@ -8,14 +8,15 @@ Because I'm tired of explaining the same things over and over again
   1.  From a [workstation](../workstations.md) with your code on it:
 
       ```bash
-      scp -rp folder_with_your_code/ infosphere:~
+      scp -rp folder_with_your_code/ infoprism:~
       ```
-  2. Your code is now on infosphere
+  2. Your code is now on infoprism
+  3. Hopefully your code should automatically sync between the workstations and cluster, but this is not always the case.
 * Where do I go to run code on the cluster?
   *   From [RAS](../remote-access/) or a [workstation](../workstations.md):
 
       ```bash
-      ssh infosphere
+      ssh infoprism
       ```
 * How do I compile code on the cluster?
   *   If using a single C/C++ file like a pleb:
@@ -30,7 +31,7 @@ Because I'm tired of explaining the same things over and over again
       make
       ```
 * Do I need to compile my code on the cluster?
-  * **YES**, there is no other option, binaries will _**never**_ be compatible. This is not a challenge, this is a statement of fact. Do not complain if you `a.out` from the workstation doesn't work.
+  * **YES**, there is no other option, binaries will _**never**_ be compatible. This is not a challenge, this is a statement of fact. Do not complain if your `a.out` from the workstation doesn't work.
 * Now that I did all that, how do I run code on the cluster?
   *   If using an MPI binary _(most parallel computing classes)_, or just running a non-MPI binary `n` number of times:
 
@@ -45,14 +46,23 @@ Because I'm tired of explaining the same things over and over again
 * That gives me some error about not having an account! What gives?
   * Ask a sysadmin if they can make you an account on the cluster. Point them to this document if they don't know how.
 * My job just hangs forever!
-  * Either someone is inconsiderately using the entire cluster, or the cluster is broken.
+  * Either someone is inconsiderately using the entire cluster, or the cluster is broken. If this is the case, please email us.
   * To check the former, use the `sinfo` and `squeue` commands.
+* When I access the cluster, I'm not in my home directory, I'm in the root directory!
+  * This is a problem with mounting, sometimes you just have to wait a bit.
+  * In other cases, you might just not have a home directory because that machine is being used for something important.
+
+
+
+
+
+
 
 ## Managing the Cluster
 
 Or, "I was put in charge of your mess Jack you better have documented everything." Don't worry, I didn't. Keeps you on your toes.
 
-Note: everything here expects you have root access on infosphere, and are running all these commands after getting root with [Kerberos](../../obsolete/kerberos.md) `kinit` + `ksu`.
+Note: everything here expects you have root access on infosphere, and are running all these commands as root.
 
 * What are the basic troubleshooting steps?
   * `sinfo` to view the state of the cluster

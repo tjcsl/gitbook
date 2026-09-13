@@ -1,5 +1,7 @@
 ---
-description: The CSL's clusters
+description: >-
+  The CSL's cluster. Note that this section is pretty old and may have outdated
+  details.
 ---
 
 # Cluster
@@ -40,7 +42,7 @@ Each node in each unit has its own processors and memory. Each node has two Inte
 
 #### Storage
 
-Each node has independent storage, located on the front of the compute units. Each node has six hard drive bays, and two of these are filled per node with Seagate Constellation 2.5in 7.2k 250GB SATA HDDs, which are configured in a RAID1 array on each node. However, most cluster storage is located on the Sonic (OUT OF DATE?) disk array and mounted via NFS, since user storage must be shared between nodes.
+Each node has its own storage, which may vary across nodes. Read about specifics in the [Machines ](../../machines/)section.
 
 ### GPU Node
 
@@ -52,6 +54,6 @@ Aside from the GPUs, it has two Intel Xeon E5-2620 v3 8-core 2.4GHz processors a
 
 The cluster's infrastructure is managed using the Ansible configuration management system. The Ansible plays are located in the [Ansible repository on GitLab](https://gitlab.tjhsst.edu/sysadmins/ansible), under the files `hpc.yml`, `hpcgpu.yml`, `ibm.yml`, `ibmgpu.yml`, and `clustermaster.yml`.
 
-The [CephFS](../../technologies/storage/ceph/cephfs.md) mount `/cluster` contains user home directories, which are shared between cluster nodes and the login VM. Users are expected to login to the login VM (infosphere) to run jobs using SLURM.
+The [CephFS](../../technologies/storage/ceph/cephfs.md) mount `/csl` contains user home directories, which are shared between cluster nodes, the login VM, and most workstations. Users are expected to use OnDemand or to login to infoprism (or the login VM) to run jobs using SLURM.
 
 Speaking of SLURM (the Simple Linux Utility for Resource Management), Slurm is the utility used for job control and submission. Users log in to infosphere, run some simple commands, specifying what they want to run, how many resources it should have, priority, and other optional arguments, and SLURM takes care of allocating cluster resources for them, and provides job accounting so users know the status of their jobs. More information at our [Slurm docs](slurm.md).
