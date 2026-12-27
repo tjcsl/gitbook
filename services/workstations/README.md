@@ -23,7 +23,7 @@ Most workstations have **similar** specifications listed below:
 
 
 
-<figure><img src="../.gitbook/assets/PXL_20230615_154220614.jpg" alt=""><figcaption><p>The Pit - June 2023</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/PXL_20230615_154220614.jpg" alt=""><figcaption><p>The Pit - June 2023</p></figcaption></figure>
 
 **The Pit Workstations** are workstations located in the Pit that are mainly intended for Sysadmin use. Some of the workstations below don't have the same specifications that are listed above.
 
@@ -108,6 +108,6 @@ Note that you should always check if the workstation is SSHable in the first pla
 1. Open the terminal and run `ssh <YOUR_ION_USERNAME>.remote.tjhsst.edu`. This is our remote access servers, which allows you to access any CSL-related items outside of TJ. This should open a prompt that would asks you to type in your password.
 2. Once your in, you should just SSH into the workstation as so: `ssh <WORKSTATION_NAME>`.
 
-For more specific information on CSL workstations are located in [our runbooks](../general/documentation/runbooks.md).
+For more specific information on CSL workstations are located in [our runbooks](../../general/documentation/runbooks.md).
 
 Note that some workstations are being used for other purposes and may not be accessible.

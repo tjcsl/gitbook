@@ -61,5 +61,5 @@ Speaking of SLURM (the Simple Linux Utility for Resource Management), Slurm is t
 
 ## Unicron + Newer GPU Nodes
 
-We recommend using [Slurm](slurm.md) on [Unicron](../../machines/other/duke-1.md) or anything newer for GPU-intensive jobs, [HPC](../../machines/hpc-cluster/) and [Borg](../../machines/borg-cluster.md) cannot handle these jobs super well and students who have trained have complained in the past. If you are someone who is looking for GPU-intensive computing in the CSL, you may not find what you are looking for and may need to rent your own GPU server. Please **DO NOT** modify or steal existing nodes such as [workstations](../workstations.md) for your own compute needs without asking first.&#x20;
+We recommend using [Slurm](slurm.md) on [Unicron](../../machines/other/duke-1.md) or anything newer for GPU-intensive jobs, [HPC](../../machines/hpc-cluster/) and [Borg](../../machines/borg-cluster.md) cannot handle these jobs super well and students who have trained have complained in the past. If you are someone who is looking for GPU-intensive computing in the CSL, you may not find what you are looking for and may need to rent your own GPU server. Please **DO NOT** modify or steal existing nodes such as [workstations](../workstations/) for your own compute needs without asking first.&#x20;
 
