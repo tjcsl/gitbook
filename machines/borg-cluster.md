@@ -5,6 +5,10 @@ coverY: 0
 
 # Borg Cluster
 
+{% hint style="info" %}
+Please use Borg for general purpose jobs. It's not recommended for anything super computationally intensive.
+{% endhint %}
+
 Acquired as a gift by NASA, the **Borg Cluster** is our second high performance computing cluster. It consists of 40 nodes, labeled `borgw2[01-40].`
 
 ## Technical Specifications

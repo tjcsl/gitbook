@@ -1,5 +1,6 @@
 ---
 description: The CSL's remote access servers
+icon: key
 ---
 
 # Remote Access

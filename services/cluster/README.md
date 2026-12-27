@@ -2,6 +2,7 @@
 description: >-
   The CSL's cluster. Note that this section is pretty old and may have outdated
   details.
+icon: server
 ---
 
 # Cluster
@@ -57,3 +58,8 @@ The cluster's infrastructure is managed using the Ansible configuration manageme
 The [CephFS](../../technologies/storage/ceph/cephfs.md) mount `/csl` contains user home directories, which are shared between cluster nodes, the login VM, and most workstations. Users are expected to use OnDemand or to login to infoprism (or the login VM) to run jobs using SLURM.
 
 Speaking of SLURM (the Simple Linux Utility for Resource Management), Slurm is the utility used for job control and submission. Users log in to infosphere, run some simple commands, specifying what they want to run, how many resources it should have, priority, and other optional arguments, and SLURM takes care of allocating cluster resources for them, and provides job accounting so users know the status of their jobs. More information at our [Slurm docs](slurm.md).
+
+## Unicron + Newer GPU Nodes
+
+We recommend using [Slurm](slurm.md) on [Unicron](../../machines/other/duke-1.md) or anything newer for GPU-intensive jobs, [HPC](../../machines/hpc-cluster/) and [Borg](../../machines/borg-cluster.md) cannot handle these jobs super well and students who have trained have complained in the past. If you are someone who is looking for GPU-intensive computing in the CSL, you may not find what you are looking for and may need to rent your own GPU server. Please **DO NOT** modify or steal existing nodes such as [workstations](../workstations.md) for your own compute needs without asking first.&#x20;
+

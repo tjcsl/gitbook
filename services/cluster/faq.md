@@ -51,6 +51,11 @@ Because I'm tired of explaining the same things over and over again
 * When I access the cluster, I'm not in my home directory, I'm in the root directory!
   * This is a problem with mounting, sometimes you just have to wait a bit.
   * In other cases, you might just not have a home directory because that machine is being used for something important.
+* A program I need isn't installed, can you install it for me?
+  * First, please check if you can compile / download it and install it locally.
+  * If not, then you may consult the Sysadmins via email.
+
+
 
 
 

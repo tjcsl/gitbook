@@ -1,5 +1,6 @@
 ---
 description: The CSL Signage displays
+icon: tv-retro
 ---
 
 # Signage
@@ -26,7 +27,7 @@ The main contact for signages are our Signage Lead(s). The Intranet Lead(s) are 
 
 ### Signage1
 
-The first Signage displays were installed around the first release of Ion ([source](https://tjhsst.edu/\~jwoglom/ion.pdf)) (around May 2016). They were originally developed as a complement to Ion. These efforts were led by James Woglom. The Signage displays ran on a mixture of Raspberry Pi 1s, Raspberry Pi 2s, and Raspberry Pi 3s.
+The first Signage displays were installed around the first release of Ion ([source](https://tjhsst.edu/~jwoglom/ion.pdf)) (around May 2016). They were originally developed as a complement to Ion. These efforts were led by James Woglom. The Signage displays ran on a mixture of Raspberry Pi 1s, Raspberry Pi 2s, and Raspberry Pi 3s.
 
 ![](../../.gitbook/assets/signage1.png)
 

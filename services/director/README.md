@@ -1,5 +1,6 @@
 ---
 description: The Director website management platform
+icon: code
 cover: ../../.gitbook/assets/director.png
 coverY: 0
 ---

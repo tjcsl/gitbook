@@ -1,3 +1,7 @@
+---
+icon: code
+---
+
 # Development
 
 {% hint style="info" %}
